@@ -23,8 +23,9 @@ export const projects = [
     id: 'mandi-sathi',
     title: 'Mandi Sathi',
     subtitle: 'Smart Mandi Price & Farmer Assistant',
-    status: '4th Place · AgriTech Bihar',
+    status: 'AgriTech Hackathon · 4th Place',
     statusTone: 'mint',
+    previewImage: '/projects/mandi-sathi.png',
     bullets: [
       'Secured 4th place overall at the AgriTech Bihar Hackathon with a farmer-first crop pricing solution.',
       'Surfaces local mandi rates and price trends so farmers can compare markets before selling.',
@@ -33,13 +34,23 @@ export const projects = [
     tech: ['React.js', 'Node.js', 'Express.js', 'Tailwind CSS'],
     liveUrl: 'https://github.com/farhannawazish',
     codeUrl: 'https://github.com/farhannawazish',
+    specs: {
+      architecture:
+        'Client-server React and Express.js application optimized for low-bandwidth rural connectivity, fetching localized crop rates and market comparisons through lightweight REST endpoints.',
+      decisions: [
+        'Mobile-first OTP/lightweight onboarding flow with cached rate responses for slow networks.',
+        'Normalized commodity and district pricing endpoints for fast multi-mandi price comparison.',
+        'High-contrast Tailwind CSS interface engineered for outdoor mobile readability.',
+      ],
+    },
   },
   {
     id: 'book-bound',
     title: 'Book-Bound',
     subtitle: 'Blog Publishing Community Platform',
-    status: 'Full-Stack · MERN',
+    status: 'MERN Stack · Community',
     statusTone: 'amber',
+    previewImage: '/projects/book-bound.png',
     bullets: [
       'Dual-tier access pairing frictionless public reading with token-authenticated publishing tools.',
       'Relational Mongoose schemas linking authors, posts, multi-level nested comments, and engagement.',
@@ -48,28 +59,48 @@ export const projects = [
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
     liveUrl: 'https://github.com/farhannawazish/book-bound',
     codeUrl: 'https://github.com/farhannawazish/book-bound',
+    specs: {
+      architecture:
+        'Full-stack MERN community publishing platform separating frictionless public read routes from token-authenticated creator workflows backed by MongoDB.',
+      decisions: [
+        'JWT session verification and bcrypt password hashing to isolate private authoring endpoints.',
+        'Relational Mongoose data models linking authors, posts, nested comments, and engagement metrics.',
+        'Dual-tier Express middleware enforcing ownership and authentication checks on mutations.',
+      ],
+    },
   },
   {
     id: 'airdeck',
     title: 'AirDeck',
-    subtitle: 'Interactive Presentation & Deck Workspace',
-    status: 'Frontend · Interactive',
+    subtitle: 'Digital Signage & Presentation Runtime',
+    status: 'Digital Signage Platform',
     statusTone: 'amber',
+    previewImage: '/projects/airdeck.png',
     bullets: [
-      'Browser-based slide workspace engineered for rapid keyboard-driven presentation navigation.',
-      'Modular React component architecture handling slide previews, deck state, and viewport scaling.',
-      'Crisp Neo-Brutalist controls with persistent local storage for seamless editing across sessions.',
+      'Browser-based digital signage and deck workspace built for reliable display playback and control.',
+      'Modular React component architecture managing slide scheduling, previews, and viewport scaling.',
+      'Store-and-forward local caching keeps screens running smoothly across intermittent connections.',
     ],
     tech: ['React.js', 'JavaScript', 'Tailwind CSS', 'Vite'],
     liveUrl: 'https://github.com/farhannawazish',
     codeUrl: 'https://github.com/farhannawazish',
+    specs: {
+      architecture:
+        'Offline-resilient digital signage and deck runtime utilizing a store-and-forward sync model so distributed display clients stay operational even during network drops.',
+      decisions: [
+        'Store-and-forward browser caching via LocalStorage to persist active decks across disconnects.',
+        'Deterministic slide scheduling engine with keyboard navigation and responsive viewport scaling.',
+        'Lightweight state diffing and modular React components for crisp, low-overhead rendering.',
+      ],
+    },
   },
   {
     id: 'tasktrack',
     title: 'TaskTrack',
     subtitle: 'Full-Stack Task & Productivity Manager',
-    status: 'Live · Full-Stack',
+    status: 'Full-Stack Productivity',
     statusTone: 'mint',
+    previewImage: '/projects/tasktrack.png',
     bullets: [
       'Full lifecycle task manager to create, update, categorize, prioritize, and batch-delete tasks.',
       'Modular Express.js REST API supporting async mutations, filtering queries, and clean error handling.',
@@ -78,6 +109,15 @@ export const projects = [
     tech: ['MongoDB Atlas', 'Express.js', 'React.js', 'Node.js', 'Tailwind CSS'],
     liveUrl: 'https://to-do-app-w4gv.onrender.com/',
     codeUrl: 'https://github.com/farhannawazish/to-do-app',
+    specs: {
+      architecture:
+        'Full-stack MERN productivity workspace backed by MongoDB Atlas and a modular Express.js REST API for real-time task lifecycle tracking across desktop and mobile.',
+      decisions: [
+        'RESTful Express.js API supporting async CRUD mutations, priority filtering, and batch deletion.',
+        'Mongoose schema validation paired with standardized JSON error responses.',
+        'Responsive Tailwind CSS UI synchronized via React hooks (useState, useEffect).',
+      ],
+    },
   },
 ];
 

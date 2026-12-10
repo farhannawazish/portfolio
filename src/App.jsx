@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Hero from './components/Hero';
 import Navbar from './components/Navbar';
+import ProjectsSection from './components/ProjectsSection';
 
 export default function App() {
   const [isDark, setIsDark] = useState(() => {
@@ -27,6 +28,7 @@ export default function App() {
       <Navbar isDark={isDark} onToggleTheme={toggleTheme} />
       <main>
         <Hero />
+        <ProjectsSection />
       </main>
     </div>
   );
