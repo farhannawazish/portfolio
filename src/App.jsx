@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react';
 import Hero from './components/Hero';
+import MilestonesSection from './components/MilestonesSection';
 import Navbar from './components/Navbar';
+import ProfilesSection from './components/ProfilesSection';
 import ProjectsSection from './components/ProjectsSection';
+import SkillsSection from './components/SkillsSection';
 
 export default function App() {
   const [isDark, setIsDark] = useState(() => {
@@ -29,6 +32,9 @@ export default function App() {
       <main>
         <Hero />
         <ProjectsSection />
+        <SkillsSection />
+        <ProfilesSection />
+        <MilestonesSection />
       </main>
     </div>
   );

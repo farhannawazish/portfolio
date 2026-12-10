@@ -125,22 +125,22 @@ export const skillCategories = [
   {
     id: 'frontend',
     title: 'Frontend',
-    items: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'React.js', 'Tailwind CSS'],
+    items: ['React.js', 'Tailwind CSS', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Vite'],
   },
   {
     id: 'backend',
     title: 'Backend',
-    items: ['Node.js', 'Express.js', 'MERN Stack', 'REST APIs', 'JWT & bcrypt'],
+    items: ['Node.js', 'Express.js', 'RESTful APIs', 'JWT Auth'],
   },
   {
     id: 'database-cloud',
     title: 'Database & Cloud',
-    items: ['MongoDB', 'MySQL', 'Supabase', 'Firebase', 'Render / Vercel'],
+    items: ['MongoDB Atlas', 'Mongoose', 'Vercel', 'Render'],
   },
   {
     id: 'tools-linux',
     title: 'Tools & Linux',
-    items: ['Git & GitHub', 'Linux CLI', 'Postman', 'VS Code', 'Python / Streamlit'],
+    items: ['Git', 'GitHub', 'Postman', 'Linux (Ubuntu)', 'C++', 'Python', 'SQL'],
   },
 ];
 
@@ -156,15 +156,15 @@ export const profiles = [
   {
     id: 'leetcode',
     platform: 'LeetCode',
-    category: 'DATA STRUCTURES & ALGORITHMS',
+    category: 'DSA PRACTICE',
     handle: '@farhannawazish',
-    highlight: 'Solving algorithmic challenges across arrays, trees, graphs, and dynamic programming.',
+    highlight: 'Solving algorithmic problems across arrays, trees, graphs, and dynamic programming.',
     url: 'https://leetcode.com/u/farhannawazish/',
   },
   {
     id: 'github',
     platform: 'GitHub',
-    category: 'OPEN SOURCE & REPOSITORIES',
+    category: 'OPEN SOURCE & PROJECTS',
     handle: '@farhannawazish',
     highlight: 'Shipping full-stack MERN applications, REST APIs, and responsive React interfaces.',
     url: 'https://github.com/farhannawazish',
@@ -183,28 +183,28 @@ export const milestones = [
   {
     id: 'btech-cse',
     title: 'B.Tech CSE (AI & ML)',
-    organization: 'Quad AI',
-    period: '2025 – 2029',
+    organization: 'National Education Policy (NEP) Tech Institute, Patna, India',
+    period: 'Inaugural Batch',
     tag: 'Education',
     description:
-      'Pursuing Computer Science & Engineering (AI & ML) in Patna, Bihar. Completed Class XII at P.N Anglo in 2024.',
+      'Pursuing undergraduate Computer Science & Engineering (AI & ML) in Patna, India as part of the Inaugural Batch.',
   },
   {
     id: 'agritech-bihar',
-    title: 'AgriTech Bihar Hackathon — 4th Place Overall',
-    organization: 'AgriTech Bihar',
-    period: 'Hackathon',
+    title: 'AgriTech Bihar Hackathon',
+    organization: 'Project: Mandi Sathi',
+    period: '4th Place Overall',
     tag: 'Achievement',
     description:
-      'Awarded 4th place overall for building Mandi Sathi, a farmer-focused market intelligence and crop pricing platform.',
+      '4th Place Overall & 3rd in Online Evaluation Round for building Mandi Sathi, a farmer-focused crop pricing platform.',
   },
   {
     id: 'cisco-js',
     title: 'Cisco JavaScript Essentials',
     organization: 'Cisco Networking Academy',
-    period: 'August 2026',
+    period: 'Certification',
     tag: 'Certification',
     description:
-      'Completed JavaScript Essentials 1 and Introduction to IoT certifications covering core JS fundamentals and connected systems.',
+      'Certified in Modern JavaScript & Core Programming Fundamentals, covering ES6+ syntax, logic, and problem solving.',
   },
 ];
