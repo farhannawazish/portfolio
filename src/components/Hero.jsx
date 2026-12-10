@@ -33,7 +33,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="top" className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-10">
+    <section id="top" className="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-10">
       <div className="nb-card rounded-2xl p-6 sm:p-10 md:p-12">
         <div className="nb-pill px-3.5 py-1.5 rounded-full bg-mint/25 dark:bg-mint/20 text-ink dark:text-inkLight mb-6">
           <span

@@ -10,7 +10,7 @@ const milestoneIcons = {
 
 export default function MilestonesSection() {
   return (
-    <section id="milestones" className="scroll-mt-20 py-10 sm:py-14">
+    <section id="milestones" className="scroll-mt-24 py-10 sm:py-14">
       <SectionHeader
         eyebrow="MILESTONES"
         title="Education & Achievements"

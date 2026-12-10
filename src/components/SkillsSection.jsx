@@ -11,7 +11,7 @@ const categoryIcons = {
 
 export default function SkillsSection() {
   return (
-    <section id="skills" className="scroll-mt-20 py-10 sm:py-14">
+    <section id="skills" className="scroll-mt-24 py-10 sm:py-14">
       <SectionHeader
         eyebrow="TECH STACK"
         title="Skills"

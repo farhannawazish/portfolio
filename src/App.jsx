@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react';
+import ContactSection from './components/ContactSection';
+import Footer from './components/Footer';
 import Hero from './components/Hero';
 import MilestonesSection from './components/MilestonesSection';
 import Navbar from './components/Navbar';
@@ -27,7 +29,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-paper text-ink dark:bg-charcoal dark:text-inkLight">
+    <div className="min-h-screen overflow-x-clip bg-paper text-ink dark:bg-charcoal dark:text-inkLight">
       <Navbar isDark={isDark} onToggleTheme={toggleTheme} />
       <main>
         <Hero />
@@ -35,7 +37,9 @@ export default function App() {
         <SkillsSection />
         <ProfilesSection />
         <MilestonesSection />
+        <ContactSection />
       </main>
+      <Footer />
     </div>
   );
 }
