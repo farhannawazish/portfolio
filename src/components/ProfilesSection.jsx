@@ -6,11 +6,7 @@ import { SocialIcon } from './SocialIcons';
 export default function ProfilesSection() {
   return (
     <section id="profiles" className="scroll-mt-24 py-10 sm:py-14">
-      <SectionHeader
-        eyebrow="PROFILES"
-        title="Coding & Social"
-        subtitle="Where I build, solve, and connect"
-      />
+      <SectionHeader eyebrow="/profiles" title="Coding & Social" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -43,7 +39,7 @@ export default function ProfilesSection() {
 
               <div className="mt-5 pt-3 border-t-2 border-ink/15 dark:border-inkLight/15 flex items-center justify-between font-mono text-xs font-semibold text-ink dark:text-inkLight">
                 <span className="truncate">{profile.handle}</span>
-                <span className="text-amberAccent dark:text-mustard">Visit</span>
+                <span className="text-amberAccent dark:text-mustard">{profile.routeLabel}</span>
               </div>
             </a>
           ))}

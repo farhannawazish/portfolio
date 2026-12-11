@@ -35,7 +35,7 @@ export default function Footer() {
             href="#top"
             className="nb-btn px-3 py-1.5 rounded-lg bg-mustard text-ink font-mono text-xs"
           >
-            <span>Top</span>
+            <span>/top</span>
             <ArrowUp className="w-3.5 h-3.5" />
           </a>
         </div>

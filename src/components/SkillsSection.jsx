@@ -12,11 +12,7 @@ const categoryIcons = {
 export default function SkillsSection() {
   return (
     <section id="skills" className="scroll-mt-24 py-10 sm:py-14">
-      <SectionHeader
-        eyebrow="TECH STACK"
-        title="Skills"
-        subtitle="Core languages, frameworks, and tooling"
-      />
+      <SectionHeader eyebrow="/skills" title="Skills & Tech Stack" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

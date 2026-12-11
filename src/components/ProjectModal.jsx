@@ -121,17 +121,17 @@ export default function ProjectModal({ project, onClose }) {
             href={project.codeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="nb-btn px-4 py-2 rounded-lg bg-cardLight dark:bg-charcoal text-ink dark:text-inkLight text-sm"
+            className="nb-btn px-4 py-2 rounded-lg bg-cardLight dark:bg-charcoal text-ink dark:text-inkLight font-mono text-sm"
           >
-            View Code
+            /code
           </a>
           <a
             href={project.liveUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="nb-btn px-4 py-2 rounded-lg bg-mustard text-ink text-sm"
+            className="nb-btn px-4 py-2 rounded-lg bg-mustard text-ink font-mono text-sm"
           >
-            <span>Live Demo</span>
+            <span>/live-demo</span>
             <ExternalLink className="w-3.5 h-3.5" />
           </a>
         </div>

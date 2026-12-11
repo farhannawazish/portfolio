@@ -55,29 +55,29 @@ export default function Hero() {
           {heroData.bio}
         </p>
 
-        <div className="mt-8 flex flex-wrap items-center gap-4">
+        <div className="mt-7 flex flex-wrap items-center gap-3">
           <a
             href="#projects"
-            className="nb-btn px-6 py-3 rounded-xl bg-mustard text-ink text-sm sm:text-base"
+            className="nb-btn px-4 py-2 rounded-lg bg-mustard text-ink font-mono text-sm"
           >
-            <span>View Projects</span>
-            <ArrowDownRight className="w-4 h-4" />
+            <span>/view-projects</span>
+            <ArrowDownRight className="w-3.5 h-3.5" />
           </a>
 
           <a
             href={heroData.resumeUrl}
             download="Md_Farhan_Nawazish_Resume.pdf"
-            className="nb-btn px-6 py-3 rounded-xl bg-cardLight dark:bg-charcoal text-ink dark:text-inkLight text-sm sm:text-base"
+            className="nb-btn px-4 py-2 rounded-lg bg-cardLight dark:bg-charcoal text-ink dark:text-inkLight font-mono text-sm"
           >
-            <Download className="w-4 h-4" />
-            <span>Download Resume</span>
+            <Download className="w-3.5 h-3.5" />
+            <span>/resume</span>
           </a>
 
           <button
             type="button"
             onClick={handleCopyEmail}
             aria-label="Copy email address to clipboard"
-            className={`nb-btn px-4 py-3 rounded-xl font-mono text-xs sm:text-sm ${
+            className={`nb-btn px-4 py-2 rounded-lg font-mono text-xs sm:text-sm max-w-full ${
               copied
                 ? 'bg-mint text-ink'
                 : 'bg-paper dark:bg-charcoal text-ink dark:text-inkLight'
@@ -85,13 +85,13 @@ export default function Hero() {
           >
             {copied ? (
               <>
-                <Check className="w-4 h-4" />
+                <Check className="w-3.5 h-3.5 shrink-0" />
                 <span>Copied!</span>
               </>
             ) : (
               <>
-                <Copy className="w-4 h-4" />
-                <span>{heroData.email}</span>
+                <Copy className="w-3.5 h-3.5 shrink-0" />
+                <span className="truncate">{heroData.email}</span>
               </>
             )}
           </button>

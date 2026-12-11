@@ -11,11 +11,7 @@ const milestoneIcons = {
 export default function MilestonesSection() {
   return (
     <section id="milestones" className="scroll-mt-24 py-10 sm:py-14">
-      <SectionHeader
-        eyebrow="MILESTONES"
-        title="Education & Achievements"
-        subtitle="Academic foundation, hackathons & certifications"
-      />
+      <SectionHeader eyebrow="/milestones" title="Education & Achievements" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

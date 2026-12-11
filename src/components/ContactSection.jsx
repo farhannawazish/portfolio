@@ -101,7 +101,7 @@ export default function ContactSection() {
           return;
         }
       } catch {
-        // Fall through to mailto if network request fails
+        setStatusMessage('');
       } finally {
         setIsSubmitting(false);
       }
@@ -121,11 +121,7 @@ export default function ContactSection() {
 
   return (
     <section id="contact" className="scroll-mt-24 py-10 sm:py-14 pb-16">
-      <SectionHeader
-        eyebrow="INQUIRY"
-        title="Contact Me"
-        subtitle="Open for internships, collaborations & engineering roles"
-      />
+      <SectionHeader eyebrow="/contact" title="Contact Me" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="nb-card rounded-2xl p-6 sm:p-10">
@@ -177,7 +173,7 @@ export default function ContactSection() {
                 <p className="font-mono text-xs font-bold uppercase tracking-wider text-ink/70 dark:text-inkLight/70 mb-3">
                   Connect Online
                 </p>
-                <div className="flex flex-wrap items-center gap-3">
+                <div className="flex flex-wrap items-center gap-2.5">
                   {orderedSocials.map((social) => (
                     <a
                       key={social.id}
@@ -186,9 +182,10 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       aria-label={social.platform}
                       title={social.platform}
-                      className="nb-btn w-11 h-11 rounded-full bg-paper dark:bg-charcoal text-ink dark:text-inkLight hover:bg-mustard hover:text-ink dark:hover:bg-mustard dark:hover:text-ink"
+                      className="nb-btn px-3.5 py-2 rounded-full bg-paper dark:bg-charcoal text-ink dark:text-inkLight font-mono text-xs hover:bg-mustard hover:text-ink dark:hover:bg-mustard dark:hover:text-ink"
                     >
-                      <SocialIcon id={social.id} className="w-4 h-4" />
+                      <SocialIcon id={social.id} className="w-3.5 h-3.5" />
+                      <span>{social.routeLabel}</span>
                     </a>
                   ))}
                 </div>
