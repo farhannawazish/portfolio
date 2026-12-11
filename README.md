@@ -1,16 +1,17 @@
-# React + Vite
+# Md Farhan Nawazish — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal portfolio website built with a custom **Neo-Brutalist** design system, featuring a responsive light/dark theme toggle, interactive project architecture modals, and data-driven content sections.
 
-Currently, two official plugins are available:
+**Live Demo:** `<your-vercel-url>`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Custom Neo-Brutalist UI:** High-contrast `2px` solid borders, hard offset drop shadows, tactile press states, and an 85/10/5 color hierarchy.
+- **Light & Dark Theme Toggle:** Persisted via `localStorage` with adapted shadow contrast for dark surfaces.
+- **Featured Projects & Specs Modal:** Interactive showcase for **Mandi Sathi**, **Book-Bound**, **AirDeck**, and **TaskTrack** with architecture breakdowns.
+- **Data-Driven Content:** All projects, skills, coding profiles (GitHub, LinkedIn, LeetCode, CodeChef), and milestones are managed cleanly from `src/data/portfolioData.js`.
+- **One-Click Contact & Inquiry Form:** Instant clipboard email copy (`mdfarhannawazish@gmail.com`) and responsive contact form.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+- **Frontend:** React.js, Vite, Tailwind CSS
+- **Icons & Typography:** Lucide React, Space Grotesk, Inter, JetBrains Mono
+- **Deployment:** Vercel
