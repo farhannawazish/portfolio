@@ -13,8 +13,13 @@ export const heroData = {
   role: 'Full-Stack Developer · MERN & AI/ML',
   bio: 'Computer Science (AI & ML) undergrad at Quad AI building reliable, user-centric software with React, Node.js, Express, MongoDB, and SQL. Focused on clean architecture, fast interfaces, and real-world impact.',
   email: 'mdfarhannawazish@gmail.com',
-  location: 'Patna, Bihar',
+  location: 'Patna, India',
   resumeUrl: '/Md_Farhan_Nawazish_Resume.pdf',
+  quickInfo: [
+    { label: 'Location', value: 'Patna, India' },
+    { label: 'Focus', value: 'MERN Stack & AI/ML' },
+    { label: 'Latest', value: '4th Place · AgriTech Bihar' },
+  ],
 };
 
 export const projects = [

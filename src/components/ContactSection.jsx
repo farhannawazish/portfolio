@@ -170,10 +170,10 @@ export default function ContactSection() {
               </button>
 
               <div>
-                <p className="font-mono text-xs font-bold uppercase tracking-wider text-ink/70 dark:text-inkLight/70 mb-3">
-                  Connect Online
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-zinc-600 dark:text-zinc-400 mb-3">
+                  CONNECT DIRECTLY
                 </p>
-                <div className="flex flex-wrap items-center gap-2.5">
+                <div className="grid grid-cols-2 gap-2.5">
                   {orderedSocials.map((social) => (
                     <a
                       key={social.id}
@@ -182,9 +182,9 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       aria-label={social.platform}
                       title={social.platform}
-                      className="nb-btn px-3.5 py-2 rounded-full bg-paper dark:bg-charcoal text-ink dark:text-inkLight font-display text-xs font-semibold hover:bg-mustard hover:text-ink dark:hover:bg-mustard dark:hover:text-ink"
+                      className="nb-btn w-full px-3.5 py-2.5 rounded-xl bg-paper dark:bg-charcoal text-ink dark:text-inkLight font-display text-xs sm:text-sm font-semibold hover:bg-mustard hover:text-ink dark:hover:bg-mustard dark:hover:text-ink"
                     >
-                      <SocialIcon id={social.id} className="w-3.5 h-3.5" />
+                      <SocialIcon id={social.id} className="w-4 h-4 shrink-0" />
                       <span>{social.platform}</span>
                     </a>
                   ))}
@@ -212,7 +212,7 @@ export default function ContactSection() {
                     value={formData.name}
                     onChange={handleChange('name')}
                     placeholder="John Doe"
-                    className="w-full px-4 py-3 rounded-xl border-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark text-ink dark:text-inkLight placeholder:text-ink/45 dark:placeholder:text-inkLight/45 focus:outline-none focus:ring-2 focus:ring-amberAccent dark:focus:ring-mustard text-sm sm:text-base"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark text-ink dark:text-inkLight placeholder:text-zinc-500 dark:placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-amberAccent dark:focus:ring-mustard text-sm sm:text-base"
                   />
                   {errors.name && (
                     <p className="mt-1.5 font-mono text-xs font-semibold text-red-600 dark:text-red-400">
@@ -235,7 +235,7 @@ export default function ContactSection() {
                     value={formData.email}
                     onChange={handleChange('email')}
                     placeholder="john@example.com"
-                    className="w-full px-4 py-3 rounded-xl border-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark text-ink dark:text-inkLight placeholder:text-ink/45 dark:placeholder:text-inkLight/45 focus:outline-none focus:ring-2 focus:ring-amberAccent dark:focus:ring-mustard text-sm sm:text-base"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark text-ink dark:text-inkLight placeholder:text-zinc-500 dark:placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-amberAccent dark:focus:ring-mustard text-sm sm:text-base"
                   />
                   {errors.email && (
                     <p className="mt-1.5 font-mono text-xs font-semibold text-red-600 dark:text-red-400">
@@ -258,7 +258,7 @@ export default function ContactSection() {
                     value={formData.message}
                     onChange={handleChange('message')}
                     placeholder="Hello, I would like to discuss..."
-                    className="w-full px-4 py-3 rounded-xl border-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark text-ink dark:text-inkLight placeholder:text-ink/45 dark:placeholder:text-inkLight/45 focus:outline-none focus:ring-2 focus:ring-amberAccent dark:focus:ring-mustard text-sm sm:text-base resize-y"
+                    className="w-full px-4 py-3 rounded-xl border-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark text-ink dark:text-inkLight placeholder:text-zinc-500 dark:placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-amberAccent dark:focus:ring-mustard text-sm sm:text-base resize-y"
                   />
                   {errors.message && (
                     <p className="mt-1.5 font-mono text-xs font-semibold text-red-600 dark:text-red-400">

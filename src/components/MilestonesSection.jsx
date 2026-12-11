@@ -22,7 +22,7 @@ export default function MilestonesSection() {
             return (
               <article
                 key={milestone.id}
-                className="nb-card rounded-2xl p-6 flex flex-col justify-between gap-4"
+                className="nb-card rounded-2xl p-6 h-full flex flex-col justify-between gap-4"
               >
                 <div>
                   <div className="flex items-center justify-between gap-3 mb-4">
@@ -45,7 +45,7 @@ export default function MilestonesSection() {
                     {milestone.title}
                   </h3>
 
-                  <p className="mt-1 font-mono text-xs font-semibold text-amberAccent dark:text-mustard">
+                  <p className="mt-1 font-mono text-xs font-semibold text-zinc-600 dark:text-zinc-400">
                     {milestone.organization}
                   </p>
 

@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <footer className="border-t-2 border-ink dark:border-inkLight bg-cardLight dark:bg-cardDark">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p className="font-mono text-xs text-ink/80 dark:text-inkLight/80 text-center sm:text-left">
+        <p className="text-xs font-mono text-zinc-700 dark:text-zinc-300 text-center sm:text-left">
           © 2026 Md Farhan Nawazish · Built with React &amp; Tailwind CSS
         </p>
 
@@ -33,9 +33,9 @@ export default function Footer() {
 
           <a
             href="#top"
-            className="nb-btn px-3 py-1.5 rounded-lg bg-mustard text-ink font-mono text-xs"
+            className="nb-btn px-3 py-1.5 rounded-lg bg-mustard text-ink text-xs"
           >
-            <span>/top</span>
+            <span>Top</span>
             <ArrowUp className="w-3.5 h-3.5" />
           </a>
         </div>
