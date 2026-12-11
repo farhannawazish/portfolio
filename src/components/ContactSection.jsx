@@ -182,10 +182,10 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       aria-label={social.platform}
                       title={social.platform}
-                      className="nb-btn px-3.5 py-2 rounded-full bg-paper dark:bg-charcoal text-ink dark:text-inkLight font-mono text-xs hover:bg-mustard hover:text-ink dark:hover:bg-mustard dark:hover:text-ink"
+                      className="nb-btn px-3.5 py-2 rounded-full bg-paper dark:bg-charcoal text-ink dark:text-inkLight font-display text-xs font-semibold hover:bg-mustard hover:text-ink dark:hover:bg-mustard dark:hover:text-ink"
                     >
                       <SocialIcon id={social.id} className="w-3.5 h-3.5" />
-                      <span>{social.routeLabel}</span>
+                      <span>{social.platform}</span>
                     </a>
                   ))}
                 </div>

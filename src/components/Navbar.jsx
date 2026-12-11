@@ -13,17 +13,17 @@ export default function Navbar({ isDark, onToggleTheme }) {
       >
         <a
           href="#top"
-          className="font-mono font-bold text-base sm:text-lg tracking-[-0.02em] text-ink dark:text-inkLight hover:text-amberAccent dark:hover:text-mustard transition-colors whitespace-nowrap"
+          className="font-display font-bold text-base sm:text-lg tracking-[-0.02em] text-ink dark:text-inkLight hover:text-amberAccent dark:hover:text-mustard transition-colors whitespace-nowrap"
         >
           {heroData.brand}
         </a>
 
-        <ul className="hidden md:flex items-center gap-5">
+        <ul className="hidden md:flex items-center gap-6">
           {navLinks.map((link) => (
             <li key={link.href}>
               <a
                 href={link.href}
-                className="font-mono text-xs lg:text-sm font-semibold text-ink/85 dark:text-inkLight/85 hover:text-amberAccent dark:hover:text-mustard transition-colors"
+                className="font-display text-sm font-semibold text-ink/85 dark:text-inkLight/85 hover:text-amberAccent dark:hover:text-mustard transition-colors"
               >
                 {link.label}
               </a>
@@ -46,9 +46,9 @@ export default function Navbar({ isDark, onToggleTheme }) {
             href={heroData.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="nb-btn px-3.5 h-9 rounded-lg bg-mustard text-ink font-mono text-xs sm:text-sm"
+            className="nb-btn px-4 h-9 rounded-lg bg-mustard text-ink font-display text-sm"
           >
-            /resume
+            Resume
           </a>
 
           <button
@@ -71,7 +71,7 @@ export default function Navbar({ isDark, onToggleTheme }) {
                 <a
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="block py-2 px-3 rounded-lg font-mono text-sm font-semibold text-ink dark:text-inkLight hover:bg-mustard hover:text-ink transition-colors"
+                  className="block py-2 px-3 rounded-lg font-display text-sm font-semibold text-ink dark:text-inkLight hover:bg-mustard hover:text-ink transition-colors"
                 >
                   {link.label}
                 </a>

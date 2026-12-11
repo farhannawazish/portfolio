@@ -22,7 +22,6 @@ export default function ProfilesSection() {
                 <span className="w-10 h-10 rounded-lg border-2 border-ink dark:border-inkLight bg-paper dark:bg-charcoal text-ink dark:text-inkLight flex items-center justify-center group-hover:bg-mustard group-hover:text-ink transition-colors">
                   <SocialIcon id={profile.id} className="w-4 h-4" />
                 </span>
-                <ArrowUpRight className="w-4 h-4 text-ink/60 dark:text-inkLight/60 group-hover:text-ink dark:group-hover:text-inkLight transition-colors" />
               </div>
 
               <h3 className="mt-4 font-display text-xl font-bold text-ink dark:text-inkLight">
@@ -37,9 +36,14 @@ export default function ProfilesSection() {
                 {profile.highlight}
               </p>
 
-              <div className="mt-5 pt-3 border-t-2 border-ink/15 dark:border-inkLight/15 flex items-center justify-between font-mono text-xs font-semibold text-ink dark:text-inkLight">
-                <span className="truncate">{profile.handle}</span>
-                <span className="text-amberAccent dark:text-mustard">{profile.routeLabel}</span>
+              <div className="mt-5 pt-3 border-t-2 border-ink/15 dark:border-inkLight/15 flex items-center justify-between gap-2">
+                <span className="font-mono text-xs font-semibold text-ink dark:text-inkLight truncate">
+                  {profile.handle}
+                </span>
+                <span className="inline-flex items-center gap-1 shrink-0 bg-amber-400 text-ink border-2 border-ink dark:border-inkLight shadow-[2px_2px_0px_#111827] dark:shadow-[2px_2px_0px_#F4F4F5] px-3 py-1 rounded-lg font-display text-xs font-semibold">
+                  <span>Visit</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </span>
               </div>
             </a>
           ))}
